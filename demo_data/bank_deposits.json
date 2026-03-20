@@ -1,0 +1,10 @@
+[
+  {
+    "id": "DEP-001",
+    "settlementBatchId": "FISERV-BATCH-2026-0320-001",
+    "amount": 15092,
+    "depositDate": "2026-03-22",
+    "bankAccount": "****4821",
+    "status": "CONFIRMED"
+  }
+]

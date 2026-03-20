@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Clover-inspired palette -->
+    <color name="clover_green">#1DB954</color>
+    <color name="clover_green_dark">#179443</color>
+    <color name="clover_green_light">#E8F5E9</color>
+
+    <color name="primary">#1DB954</color>
+    <color name="primary_dark">#179443</color>
+    <color name="primary_light">#E8F5E9</color>
+    <color name="accent">#00897B</color>
+
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <color name="status_success">#43A047</color>
+    <color name="status_warning">#FB8C00</color>
+    <color name="status_error">#E53935</color>
+    <color name="status_info">#1E88E5</color>
+
+    <color name="layer_sales">#1E88E5</color>
+    <color name="layer_settlements">#8E24AA</color>
+    <color name="layer_deposits">#00897B</color>
+
+    <color name="urgency_high">#E53935</color>
+    <color name="urgency_medium">#FB8C00</color>
+    <color name="urgency_low">#43A047</color>
+
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+</resources>

@@ -1,0 +1,4 @@
+CLOVER_APP_ID=your_app_id
+CLOVER_API_TOKEN=your_merchant_test_token
+CLOVER_MERCHANT_ID=your_13char_merchant_id
+ANTHROPIC_API_KEY=your_anthropic_key

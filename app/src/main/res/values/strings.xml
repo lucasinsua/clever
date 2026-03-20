@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clever</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Clever</string>
+    <string name="tab_overview">Overview</string>
+    <string name="tab_flow">Money Flow</string>
+    <string name="tab_unreconciled">Unreconciled</string>
+
+    <!-- Reconciliation Layers -->
+    <string name="layer_sales">SALES</string>
+    <string name="layer_settlements">SETTLEMENTS</string>
+    <string name="layer_deposits">DEPOSITS</string>
+    <string name="matched">matched</string>
+    <string name="validated">validated</string>
+    <string name="confirmed">confirmed</string>
+
+    <!-- Sankey -->
+    <string name="sankey_title">Reconciliation Flow</string>
+    <string name="sankey_subtitle">End-to-end money flow visualization</string>
+
+    <!-- Unreconciled -->
+    <string name="unreconciled_title">Unreconciled Transactions</string>
+    <string name="search_hint">Search by ID, amount, layer, status\u2026</string>
+    <string name="no_unreconciled">All transactions reconciled</string>
+    <string name="action_investigate">Investigate</string>
+    <string name="action_contact_fiserv">Contact Fiserv</string>
+    <string name="action_contact_bank">Contact Bank</string>
+    <string name="action_flag_review">Flag for Review</string>
+    <string name="action_mark_resolved">Mark Resolved</string>
+    <string name="action_create_dispute">Create Dispute</string>
+    <string name="action_accept">Accept</string>
+
+    <!-- Chargebacks -->
+    <string name="active_chargebacks">ACTIVE CHARGEBACKS</string>
+    <string name="days_remaining">%d days</string>
+
+    <!-- Dispute -->
+    <string name="dispute_title">Dispute Assistant</string>
+    <string name="triage_title">YOUR POSITION</string>
+    <string name="evidence_title">EVIDENCE</string>
+    <string name="qa_title">DISPUTE ASSISTANT</string>
+    <string name="letter_title">RESPONSE LETTER</string>
+    <string name="build_evidence">Build evidence checklist</string>
+    <string name="ask_question">Ask a question</string>
+    <string name="draft_letter">Draft letter</string>
+    <string name="send">Send</string>
+    <string name="copy">Copy</string>
+    <string name="share_email">Share via email</string>
+    <string name="upload_evidence">Upload Evidence</string>
+    <string name="upload_description_hint">Describe this evidence\u2026</string>
+    <string name="recommended_strategy">Recommended: %s</string>
+    <string name="next_48_hours">NEXT 48 HOURS</string>
+
+    <!-- Transaction details -->
+    <string name="transaction_id">Transaction ID</string>
+    <string name="card_info">Card Info</string>
+    <string name="network">Network</string>
+    <string name="merchant_id">Merchant ID</string>
+    <string name="transaction_date">Date</string>
+    <string name="location">Location</string>
+
+    <!-- Filters -->
+    <string name="filter_all">All</string>
+    <string name="filter_sales">Sales</string>
+    <string name="filter_settlements">Settlements</string>
+    <string name="filter_deposits">Deposits</string>
+</resources>

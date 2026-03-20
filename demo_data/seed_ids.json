@@ -1,0 +1,29 @@
+[
+  {
+    "scenario": "CLEAN",
+    "orderId": "ORD-001",
+    "paymentId": "PAY-DEMO-001",
+    "amount": 15400,
+    "currency": "USD"
+  },
+  {
+    "scenario": "FEE_DISCREPANCY",
+    "orderId": "ORD-002",
+    "paymentId": "PAY-DEMO-002",
+    "amount": 8900,
+    "currency": "USD"
+  },
+  {
+    "scenario": "MISSING_FROM_SETTLEMENT",
+    "orderId": "ORD-003",
+    "paymentId": "PAY-DEMO-003",
+    "amount": 22500,
+    "currency": "USD"
+  },
+  {
+    "scenario": "ORPHANED_REFUND",
+    "refundId": "REF-001",
+    "amount": 5000,
+    "currency": "USD"
+  }
+]

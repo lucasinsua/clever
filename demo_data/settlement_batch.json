@@ -1,0 +1,26 @@
+{
+  "id": "FISERV-BATCH-2026-0320-001",
+  "settlementDate": "2026-03-20",
+  "transactions": [
+    {
+      "cloverPaymentId": "PAY-DEMO-001",
+      "grossAmount": 15400,
+      "fees": {
+        "networkAssessmentFee": 46,
+        "interchangeFee": 262,
+        "processingFee": 0
+      },
+      "netAmount": 15092
+    },
+    {
+      "cloverPaymentId": "PAY-DEMO-002",
+      "grossAmount": 8900,
+      "fees": {
+        "networkAssessmentFee": 27,
+        "interchangeFee": 712,
+        "processingFee": 0
+      },
+      "netAmount": 8161
+    }
+  ]
+}
